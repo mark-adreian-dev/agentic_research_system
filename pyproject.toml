@@ -1,0 +1,37 @@
+[project]
+name = "agentic-research-system"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Mark Adreian K. Ramos", email = "ramos.mark.adreian@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "ipykernel>=7.4.0",
+    "langchain>=1.7.1",
+    "langchain-community>=0.4.2",
+    "langchain-openai>=1.8.11",
+    "langchain-tavily>=0.2.18",
+    "langsmith>=0.18.3",
+    "lxml>=6.2.1",
+    "python-dotenv>=1.2.5",
+    "readability-lxml>=0.9",
+    "requests>=2.34.2",
+    "streamlit>=1.69.0",
+    "tavily-python>=0.8.5",
+    "trafilatura>=2.4.0",
+]
+
+[project.scripts]
+dev = "agentic_research_system:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]

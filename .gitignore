@@ -1,0 +1,117 @@
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# =========================
+# Virtual Environments
+# =========================
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# uv
+# =========================
+# Keep uv.lock tracked for reproducible dependencies.
+# Ignore local uv cache if configured inside the project.
+.uv-cache/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# IDEs and Editors
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# =========================
+# Operating System
+# =========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Testing and Coverage
+# =========================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.pyright/
+
+# =========================
+# Jupyter Notebooks
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# Build and Packaging
+# =========================
+pip-wheel-metadata/
+
+# =========================
+# Temporary Files
+# =========================
+*.tmp
+*.bak
+*.orig
+
+# =========================
+# Agentic Research System
+# =========================
+# Generated research outputs
+outputs/
+artifacts/
+reports/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Vector databases and indexes
+chroma_db/
+.lancedb/
+faiss_index/
+
+# Cache
+.cache/
+cache/
+
+# =========================
+# Secrets and Credentials
+# =========================
+*.pem
+*.key
+credentials.json
+service-account.json
