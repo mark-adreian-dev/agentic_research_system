@@ -18,6 +18,7 @@ tavily_client = TavilyClient(api_key=TAVILY_API_KEY)
 
 @tool
 def web_search(query: str) -> str: 
+    """Search the web using Tavily and return relevant search results."""
     response = tavily_client.search(query=query, max_results=1)
     results = response["results"]
     out = []
@@ -33,7 +34,7 @@ def web_search(query: str) -> str:
 
 @tool
 def scrape_url(url: str) -> str:
-
+    """Scrape a webpage and extract its readable text content."""
     headers = {
         "User-Agent": (
             "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
